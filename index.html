@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="scroll-smooth">
 
 <head>
     <!-- Google tag (gtag.js) -->
@@ -8,38 +8,57 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-    
+
       gtag('config', 'G-4KDCV734RN');
     </script>
+
+    <!-- Meta Pixel Hook (Kích hoạt tự động khi điền META_PIXEL_ID sau khi Business accept Pixel Terms) -->
+    <script>
+      var META_PIXEL_ID = '';
+      if (META_PIXEL_ID) {
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', META_PIXEL_ID);
+        fbq('track', 'PageView');
+      }
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trúc Lam Spa Quận 8 | Gội Đầu Dưỡng Sinh & Massage Trị Liệu TP.HCM</title>
+    <title>Trúc Lam Spa Quận 8 | Trị Liệu Cổ Vai Gáy 349K &amp; Gội Đầu Dưỡng Sinh</title>
     <meta name="description"
-        content="Trúc Lam Spa - 38 Tạ Quang Bửu, Quận 8, TP.HCM. Gội đầu dưỡng sinh từ 69K, massage trị liệu cổ vai gáy 199K (Giờ Vàng). Đặt lịch ngay: 093 796 75 66.">
+        content="Trúc Lam Spa - 38 Tạ Quang Bửu, Quận 8, TP.HCM. Trị liệu Cổ Vai Gáy 60 phút 349K — Cam kết không hết đau = Miễn phí, gội đầu dưỡng sinh từ 69K. Đặt lịch ngay: 093 796 75 66.">
     <meta name="keywords" content="spa quận 8, gội đầu dưỡng sinh quận 8, massage trị liệu quận 8, trị liệu cổ vai gáy hcm, spa hcm, trúc lam spa">
-    <link rel="icon" type="image/jpeg" href="./assets/lam-spa-icon.jpg">
+    <link rel="icon" type="image/jpeg" href="./assets/lam-spa-icon.jpeg">
 
-    <!-- Schema.org LocalBusiness (B4) -->
+    <!-- Schema.org LocalBusiness / DaySpa -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "DaySpa",
       "name": "Trúc Lam Spa",
-      "description": "Gội đầu dưỡng sinh, massage trị liệu chuyên sâu, triệt lông tại Quận 8 TP.HCM. Đến là khoẻ - Đến là đẹp.",
+      "description": "Trị liệu cổ vai gáy chuyên sâu (nắn chỉnh, giác hơi, đắp thuốc đông y), gội đầu dưỡng sinh, massage body đá nóng tại Quận 8 TP.HCM. Cam kết không hết đau = Miễn phí.",
       "url": "https://truclamvongcat.github.io/lam_spa",
       "telephone": "+84937967566",
+      "hasMap": "https://maps.app.goo.gl/U1SUJUK53sbnyC6W9",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "38 Tạ Quang Bửu, Chánh Hưng (Phường 2 cũ)",
         "addressLocality": "Quận 8",
         "addressRegion": "Hồ Chí Minh",
-        "postalCode": "700000",
+        "postalCode": "73023",
         "addressCountry": "VN"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 10.7394,
-        "longitude": 106.6633
+        "latitude": 10.7442854,
+        "longitude": 106.6849378
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
@@ -48,10 +67,16 @@
         "closes": "22:00"
       },
       "priceRange": "69.000đ – 500.000đ",
-      "image": "https://truclamvongcat.github.io/lam_spa/assets/lam-spa-icon.jpg",
+      "image": "https://truclamvongcat.github.io/lam_spa/assets/lam-spa-icon.jpeg",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "7"
+      },
       "sameAs": [
         "https://www.tiktok.com/@truclamchuyencovaigay",
-        "https://www.facebook.com/61552107865259"
+        "https://www.facebook.com/61552107865259",
+        "https://maps.app.goo.gl/U1SUJUK53sbnyC6W9"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -65,8 +90,8 @@
           },
           {
             "@type": "Offer",
-            "name": "Trị Liệu Cổ Vai Gáy 60 phút (Giờ Vàng)",
-            "price": "199000",
+            "name": "Trị Liệu Cổ Vai Gáy Chuyên Sâu 60 phút (Cam kết hiệu quả)",
+            "price": "349000",
             "priceCurrency": "VND"
           },
           {
@@ -80,7 +105,7 @@
     }
     </script>
 
-    <!-- Tích hợp Tailwind CSS qua CDN -->
+    <!-- Tailwind CSS qua CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -102,287 +127,518 @@
 <body class="bg-spa-light text-gray-800 font-sans antialiased relative">
 
     <!-- Top Announcement Bar -->
-    <aside aria-label="Khuyến mãi" class="bg-gradient-to-r from-red-600 to-amber-600 text-white py-2 px-4 text-center text-xs sm:text-sm font-semibold tracking-wide shadow-md">
-        <a href="https://m.me/61552107865259" target="_blank" class="hover:underline inline-flex items-center justify-center gap-2 flex-wrap">
-            <span>🔥 <strong>GIỜ VÀNG (10h – 14h):</strong> Trị liệu Cổ Vai Gáy 60' lần đầu chỉ <strong>199.000đ</strong> <span class="line-through text-red-200">349.000đ</span></span>
-            <span class="bg-white text-red-600 text-[11px] font-bold px-2 py-0.5 rounded-full uppercase">Chỉ 5 suất/ngày - Đặt ngay</span>
+    <aside aria-label="Cam kết dịch vụ" class="bg-gradient-to-r from-spa-dark to-emerald-700 text-white py-2 px-4 text-center text-xs sm:text-sm font-semibold tracking-wide shadow-md">
+        <a href="#dat-lich" class="hover:underline inline-flex items-center justify-center gap-2 flex-wrap">
+            <span>🛡️ <strong>CAM KẾT HIỆU QUẢ:</strong> Trị liệu Cổ Vai Gáy 60' chỉ <strong>349.000đ</strong> — Không hết đau = Miễn phí hoàn toàn</span>
+            <span class="bg-white text-spa-dark text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase">Đặt lịch ngay</span>
         </a>
     </aside>
 
     <!-- Header -->
     <header class="bg-white shadow-md sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center gap-3">
             <div class="flex items-center gap-3">
-                <!-- Chèn Logo -->
-                <img src="./assets/lam-spa-icon.jpg" alt="Trúc Lam Spa Logo"
-                    class="h-12 object-contain rounded-full shadow-sm">
+                <img src="./assets/lam-spa-icon.jpeg" alt="Trúc Lam Spa Logo"
+                    class="h-12 w-12 object-cover rounded-full shadow-sm">
                 <div>
-                    <h1 class="text-2xl font-bold text-spa-dark tracking-wide leading-none">TRÚC LAM SPA</h1>
+                    <h1 class="text-xl sm:text-2xl font-bold text-spa-dark tracking-wide leading-none">TRÚC LAM SPA</h1>
                     <span class="text-xs text-spa italic font-medium">Đến là khoẻ - Đến là đẹp</span>
                 </div>
             </div>
-            <a href="tel:0937967566"
-                class="md:hidden bg-spa text-white px-4 py-2 rounded-full font-medium text-sm hover:bg-spa-dark transition shadow-sm">
-                📞 Gọi Ngay
-            </a>
-            <a href="https://m.me/61552107865259" target="_blank"
-                class="hidden md:inline-block bg-spa text-white px-5 py-2 rounded-full font-medium hover:bg-spa-dark transition shadow-sm">
-                Nhận Tư Vấn
-            </a>
+            <nav aria-label="Điều hướng nhanh" class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-700">
+                <a href="#khong-gian" class="hover:text-spa transition">Không gian</a>
+                <a href="#danh-gia" class="hover:text-spa transition">Đánh giá</a>
+                <a href="#bang-gia" class="hover:text-spa transition">Bảng giá</a>
+                <a href="#dat-lich" class="hover:text-spa transition">Đặt lịch</a>
+                <a href="#ban-do" class="hover:text-spa transition">Bản đồ</a>
+            </nav>
+            <div class="flex items-center gap-2">
+                <a href="tel:0937967566"
+                    class="md:hidden bg-spa text-white px-4 py-2 rounded-full font-medium text-sm hover:bg-spa-dark transition shadow-sm">
+                    📞 Gọi Ngay
+                </a>
+                <a href="#dat-lich"
+                    class="hidden md:inline-block bg-spa text-white px-5 py-2 rounded-full font-medium hover:bg-spa-dark transition shadow-sm">
+                    📅 Đặt Lịch Ngay
+                </a>
+            </div>
         </div>
     </header>
 
     <main>
-    <!-- Hero Section -->
-    <section class="bg-spa-dark text-white py-16 px-4 text-center relative overflow-hidden">
-        <div class="max-w-3xl mx-auto relative z-10">
-            <div class="inline-flex items-center gap-2 bg-red-500/20 border border-red-400 text-red-200 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold mb-6">
-                <span>⏰ Khung giờ vàng 10:00 - 14:00</span>
-                <span>•</span>
-                <span>Lần đầu trải nghiệm chỉ 199K</span>
-            </div>
-            <h2 class="text-4xl md:text-5xl font-bold mb-6">Thư Giãn Cơ Thể, Phục Hồi Năng Lượng</h2>
-            <p class="text-lg md:text-xl text-teal-100 mb-8">
-                Tận hưởng không gian bình yên và các liệu trình trị liệu chuyên sâu, gội đầu dưỡng sinh chuẩn đông y
-                ngay giữa lòng Quận 8.
-            </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="https://m.me/61552107865259" target="_blank"
-                    class="w-full sm:w-auto inline-block bg-red-500 text-white hover:bg-red-600 px-8 py-3.5 rounded-full text-lg font-bold shadow-lg hover:scale-105 transition-transform">
-                    🔥 Đặt Lịch Giờ Vàng 199K
-                </a>
-                <a href="https://zalo.me/0938967566" target="_blank"
-                    class="w-full sm:w-auto inline-block bg-white text-spa-dark px-7 py-3.5 rounded-full text-lg font-bold shadow-lg hover:bg-teal-50 transition">
-                    💬 Chat Zalo
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Dịch vụ trọng tâm (Đã cập nhật theo Menu) -->
-    <section class="py-16 px-4 max-w-6xl mx-auto">
-        <div class="text-center mb-12">
-            <h3 class="text-3xl font-bold text-spa-dark mb-4">Bảng Giá Dịch Vụ</h3>
-            <div class="w-16 h-1 bg-spa mx-auto rounded"></div>
-        </div>
-
-        <!-- 1. Gội Đầu Dưỡng Sinh -->
-        <h4 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2"><span
-                class="text-spa text-3xl">🌿</span> Gội Đầu Dưỡng Sinh</h4>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-
-            <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-spa">
-                <h5 class="text-lg font-bold text-gray-900 mb-1">Gội Đầu Thư Giãn</h5>
-                <p class="text-sm text-gray-500 mb-3">30 Phút</p>
-                <div class="text-xl font-bold text-spa mb-4">69.000đ</div>
-                <ul class="text-sm text-gray-600 space-y-1">
-                    <li>• Rửa mặt, đắp mặt nạ</li>
-                    <li>• Gội đầu sạch 2 lần</li>
-                    <li>• Ủ tóc collagen, massage đầu</li>
-                    <li>• Sấy tóc, xịt dưỡng</li>
-                </ul>
-            </div>
-
-            <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-spa">
-                <h5 class="text-lg font-bold text-gray-900 mb-1">Thư Giãn + Massage Mặt</h5>
-                <p class="text-sm text-gray-500 mb-3">40 Phút</p>
-                <div class="text-xl font-bold text-spa mb-4">100.000đ</div>
-                <ul class="text-sm text-gray-600 space-y-1">
-                    <li>• Rửa mặt, massage mặt</li>
-                    <li>• Đắp mặt nạ</li>
-                    <li>• Gội đầu sạch 2 lần</li>
-                    <li>• Ủ tóc collagen, massage đầu</li>
-                    <li>• Sấy tóc, xịt dưỡng</li>
-                </ul>
-            </div>
-
-            <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-spa bg-teal-50 relative">
-                <div class="absolute -top-3 -right-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded-full">Hot
+        <!-- 1. Hero Section -->
+        <section class="bg-spa-dark text-white py-14 sm:py-16 px-4 text-center relative overflow-hidden">
+            <div class="max-w-3xl mx-auto relative z-10">
+                <div class="inline-flex items-center gap-2 bg-white/15 border border-teal-300/40 text-teal-100 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold mb-6">
+                    <span>🛡️ Trị liệu chuyên sâu 349K</span>
+                    <span>•</span>
+                    <span>Không hết đau = Miễn phí</span>
                 </div>
-                <h5 class="text-lg font-bold text-gray-900 mb-1">Dưỡng Sinh Thư Giãn</h5>
-                <p class="text-sm text-gray-500 mb-3">60 Phút</p>
-                <div class="text-xl font-bold text-spa mb-4">169.000đ</div>
-                <ul class="text-sm text-gray-600 space-y-1">
-                    <li>• Chườm ấm thảo mộc</li>
-                    <li>• Khai hương khứu giác</li>
-                    <li>• Massage huyệt vùng đầu, tay, vai, cổ gáy</li>
-                    <li>• Tẩy trang, rửa mặt, đắp nạ</li>
-                    <li>• Gội đầu 2 lần, ủ tóc thảo dược</li>
-                    <li>• Massage đả thông kinh lạc</li>
-                </ul>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight">
+                    Hết Đau Cổ Vai Gáy, Phục Hồi Năng Lượng Tự Nhiên
+                </h2>
+                <p class="text-base sm:text-lg md:text-xl text-teal-100 mb-8">
+                    Trị liệu Đông Y chuyên sâu (nắn chỉnh + giác hơi + đắp thuốc) và gội đầu dưỡng sinh ngay giữa lòng Quận 8.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#dat-lich"
+                        class="w-full sm:w-auto inline-block bg-amber-500 text-gray-950 hover:bg-amber-400 px-8 py-3.5 rounded-full text-lg font-extrabold shadow-lg hover:scale-105 transition-transform">
+                        📅 Đặt Lịch Trị Liệu 349K
+                    </a>
+                    <a href="https://zalo.me/0938967566" target="_blank" rel="noopener noreferrer"
+                        class="w-full sm:w-auto inline-block bg-white text-spa-dark px-7 py-3.5 rounded-full text-lg font-bold shadow-lg hover:bg-teal-50 transition">
+                        💬 Chat Zalo Tư Vấn
+                    </a>
+                </div>
+                <div class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-teal-100">
+                    <span>⭐ 5.0/5 trên Google Maps</span>
+                    <span>•</span>
+                    <span>📍 38 Tạ Quang Bửu, Quận 8</span>
+                    <span>•</span>
+                    <span>⏰ 10:00 – 22:00 hàng ngày</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Không Gian & Trải Nghiệm (Đưa lên trước Bảng Giá) -->
+        <section id="khong-gian" class="bg-white py-14 px-4">
+            <div class="max-w-5xl mx-auto text-center">
+                <h3 class="text-3xl font-bold text-spa-dark mb-3">Không Gian &amp; Trải Nghiệm Thực Tế</h3>
+                <p class="text-gray-600 mb-8">Phòng trị liệu riêng tư, sạch sẽ, yên tĩnh — nơi gác lại những mệt mỏi thường ngày.</p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <img src="./assets/goi-dau-duong-sinh-3.png" alt="Gội đầu dưỡng sinh thảo mộc tại Trúc Lam Spa"
+                        class="w-full h-48 object-cover rounded-xl shadow-sm">
+                    <img src="./assets/tri-lieu-co-vai-gay-3.png" alt="Trị liệu cổ vai gáy chuyên sâu tại Quận 8"
+                        class="w-full h-48 object-cover rounded-xl shadow-sm">
+                    <img src="./assets/anh-khong-gian.jpg" alt="Không gian phòng trị liệu Trúc Lam Spa"
+                        class="w-full h-48 object-cover rounded-xl shadow-sm">
+                    <img src="./assets/anh-khong-gian-3.jpg" alt="Khu vực thư giãn yên tĩnh tại Trúc Lam Spa"
+                        class="w-full h-48 object-cover rounded-xl shadow-sm">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Social Proof — Đánh Giá Khách Hàng (Google Maps thật) -->
+        <section id="danh-gia" class="py-14 px-4 bg-spa-light">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-10">
+                    <div class="inline-flex items-center gap-2 bg-white px-4 py-1.5 rounded-full shadow-sm border border-teal-100 text-sm font-bold text-spa-dark mb-3">
+                        <span class="text-amber-500">★★★★★</span>
+                        <span>5.0 / 5.0 trên Google Maps (7 đánh giá 5 sao)</span>
+                    </div>
+                    <h3 class="text-3xl font-bold text-spa-dark mb-3">Khách Hàng Nói Gì Về Trúc Lam Spa</h3>
+                    <p class="text-gray-600">Đánh giá thực tế từ khách hàng đã trải nghiệm tại 38 Tạ Quang Bửu, Quận 8.</p>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <article class="bg-white p-5 rounded-2xl shadow-sm border border-teal-100 flex flex-col justify-between">
+                        <div>
+                            <div class="text-amber-500 text-sm mb-2" aria-label="5 sao">★★★★★</div>
+                            <p class="text-gray-700 text-sm leading-relaxed">
+                                “Tiệm làm rất chuyên nghiệp, sạch sẽ, thoải mái, giá ok.”
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                            <span class="font-bold text-gray-800">Hồ Thanh</span>
+                            <span>Google Maps</span>
+                        </div>
+                    </article>
+
+                    <article class="bg-white p-5 rounded-2xl shadow-sm border border-teal-100 flex flex-col justify-between">
+                        <div>
+                            <div class="text-amber-500 text-sm mb-2" aria-label="5 sao">★★★★★</div>
+                            <p class="text-gray-700 text-sm leading-relaxed">
+                                “Tay nghề thợ okie, mình đi 2 lần 2 bạn khác nhau đều okiela.”
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                            <span class="font-bold text-gray-800">HVy • Local Guide</span>
+                            <span>Google Maps</span>
+                        </div>
+                    </article>
+
+                    <article class="bg-white p-5 rounded-2xl shadow-sm border border-teal-100 flex flex-col justify-between">
+                        <div>
+                            <div class="text-amber-500 text-sm mb-2" aria-label="5 sao">★★★★★</div>
+                            <p class="text-gray-700 text-sm leading-relaxed">
+                                “Gội đầu nhẹ nhàng dễ thương, giá tốt.”
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                            <span class="font-bold text-gray-800">Ý Vy Ngô Thị</span>
+                            <span>Google Maps</span>
+                        </div>
+                    </article>
+
+                    <article class="bg-white p-5 rounded-2xl shadow-sm border border-teal-100 flex flex-col justify-between">
+                        <div>
+                            <div class="text-amber-500 text-sm mb-2" aria-label="5 sao">★★★★★</div>
+                            <p class="text-gray-700 text-sm leading-relaxed">
+                                “Làm Ok lắm nha.”
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                            <span class="font-bold text-gray-800">Tài Ngô Văn</span>
+                            <span>Google Maps</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="text-center mt-8">
+                    <a href="https://maps.app.goo.gl/U1SUJUK53sbnyC6W9" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 text-spa-dark font-semibold hover:underline text-sm">
+                        <span>📍 Xem tất cả đánh giá &amp; hình ảnh trên Google Maps</span>
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Bảng Giá Dịch Vụ -->
+        <section id="bang-gia" class="py-16 px-4 max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-spa-dark mb-4">Bảng Giá Dịch Vụ</h3>
+                <div class="w-16 h-1 bg-spa mx-auto rounded"></div>
             </div>
 
-            <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-spa">
-                <h5 class="text-lg font-bold text-gray-900 mb-1">Dưỡng Sinh Thư Giãn</h5>
-                <p class="text-sm text-gray-500 mb-3">90 Phút</p>
-                <div class="text-xl font-bold text-spa mb-4">269.000đ</div>
-                <ul class="text-sm text-gray-600 space-y-1">
-                    <li>• Úp massage tay, vai, cổ gáy 20'</li>
-                    <li>• Chườm ấm thảo mộc, khai hương</li>
-                    <li>• Massage huyệt vùng đầu</li>
-                    <li>• Đắp nạ ngũ hoa</li>
-                    <li>• Ủ nước thảo mộc kích mọc tóc</li>
-                    <li>• Gội sạch 2 lần, ủ tóc collagen</li>
-                </ul>
-            </div>
-        </div>
+            <!-- 1. Gội Đầu Dưỡng Sinh -->
+            <h4 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2"><span
+                    class="text-spa text-3xl">🌿</span> Gội Đầu Dưỡng Sinh</h4>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
 
-        <!-- 2. Massage Trị Liệu -->
-        <h4 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2"><span
-                class="text-spa text-3xl">💆‍♀️</span> Massage & Trị Liệu</h4>
-        <div class="grid md:grid-cols-2 gap-8 mb-16">
-            <!-- Cột Trị Liệu -->
-            <div class="bg-white p-6 rounded-2xl shadow-md">
-                <h5 class="text-xl font-bold text-spa-dark mb-4 border-b pb-2">Trị Liệu Chuyên Sâu</h5>
-                <div class="space-y-4">
-                    <div class="p-3.5 bg-gradient-to-br from-amber-50 to-red-50 rounded-xl border-2 border-red-300 shadow-sm relative">
-                        <div class="flex justify-between items-start gap-2">
+                <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-spa">
+                    <h5 class="text-lg font-bold text-gray-900 mb-1">Gội Đầu Thư Giãn</h5>
+                    <p class="text-sm text-gray-500 mb-3">30 Phút</p>
+                    <div class="text-xl font-bold text-spa mb-4">69.000đ</div>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li>• Rửa mặt, đắp mặt nạ</li>
+                        <li>• Gội đầu sạch 2 lần</li>
+                        <li>• Ủ tóc collagen, massage đầu</li>
+                        <li>• Sấy tóc, xịt dưỡng</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-spa">
+                    <h5 class="text-lg font-bold text-gray-900 mb-1">Thư Giãn + Massage Mặt</h5>
+                    <p class="text-sm text-gray-500 mb-3">40 Phút</p>
+                    <div class="text-xl font-bold text-spa mb-4">100.000đ</div>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li>• Rửa mặt, massage mặt</li>
+                        <li>• Đắp mặt nạ</li>
+                        <li>• Gội đầu sạch 2 lần</li>
+                        <li>• Ủ tóc collagen, massage đầu</li>
+                        <li>• Sấy tóc, xịt dưỡng</li>
+                    </ul>
+                </div>
+
+                <div class="bg-teal-50 p-5 rounded-2xl shadow-md border-t-4 border-spa relative">
+                    <div class="absolute -top-3 -right-3 bg-red-600 text-white text-xs font-bold px-2.5 py-1 rounded-full">Hot
+                    </div>
+                    <h5 class="text-lg font-bold text-gray-900 mb-1">Dưỡng Sinh Thư Giãn</h5>
+                    <p class="text-sm text-gray-500 mb-3">60 Phút</p>
+                    <div class="text-xl font-bold text-spa mb-4">169.000đ</div>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li>• Chườm ấm thảo mộc</li>
+                        <li>• Khai hương khứu giác</li>
+                        <li>• Massage huyệt vùng đầu, tay, vai, cổ gáy</li>
+                        <li>• Tẩy trang, rửa mặt, đắp nạ</li>
+                        <li>• Gội đầu 2 lần, ủ tóc thảo dược</li>
+                        <li>• Massage đả thông kinh lạc</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-md border-t-4 border-spa">
+                    <h5 class="text-lg font-bold text-gray-900 mb-1">Dưỡng Sinh Thư Giãn</h5>
+                    <p class="text-sm text-gray-500 mb-3">90 Phút</p>
+                    <div class="text-xl font-bold text-spa mb-4">269.000đ</div>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li>• Úp massage tay, vai, cổ gáy 20'</li>
+                        <li>• Chườm ấm thảo mộc, khai hương</li>
+                        <li>• Massage huyệt vùng đầu</li>
+                        <li>• Đắp nạ ngũ hoa</li>
+                        <li>• Ủ nước thảo mộc kích mọc tóc</li>
+                        <li>• Gội sạch 2 lần, ủ tóc collagen</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 2. Massage Trị Liệu -->
+            <h4 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2"><span
+                    class="text-spa text-3xl">💆‍♀️</span> Massage &amp; Trị Liệu</h4>
+            <div class="grid md:grid-cols-2 gap-8 mb-16">
+                <!-- Cột Trị Liệu -->
+                <div class="bg-white p-6 rounded-2xl shadow-md">
+                    <h5 class="text-xl font-bold text-spa-dark mb-4 border-b pb-2">Trị Liệu Chuyên Sâu</h5>
+                    <div class="space-y-4">
+                        <div class="p-4 bg-gradient-to-br from-teal-50 to-emerald-50 rounded-xl border-2 border-spa shadow-sm">
+                            <div class="flex justify-between items-start gap-3">
+                                <div>
+                                    <span class="inline-block bg-spa-dark text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">
+                                        🛡️ CAM KẾT: KHÔNG HẾT ĐAU = MIỄN PHÍ
+                                    </span>
+                                    <p class="font-bold text-gray-900 text-base">Đau Mỏi Vai Gáy / Mất Ngủ / Tê Tay (60')</p>
+                                    <p class="text-xs text-spa-dark font-semibold mt-1">Nắn chỉnh + giác hơi + tặng đắp thuốc đông y</p>
+                                </div>
+                                <div class="text-right whitespace-nowrap">
+                                    <span class="font-extrabold text-spa-dark text-xl">349.000đ</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
                             <div>
-                                <span class="inline-block bg-red-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full mb-1">
-                                    🔥 ƯU ĐÃI GIỜ VÀNG (10h - 14h)
-                                </span>
-                                <p class="font-bold text-gray-900 text-base">Đau Mỏi Vai Gáy / Mất Ngủ / Tê Tay (60')</p>
-                                <p class="text-xs text-red-600 font-semibold mt-0.5">Tặng đắp thuốc đông y • Lần đầu ghé spa (5 suất/ngày)</p>
+                                <p class="font-bold text-gray-800">Trị Liệu Đau Thần Kinh Tọa</p>
+                                <p class="text-xs text-spa font-medium">Tặng đắp thuốc đông y</p>
                             </div>
-                            <div class="text-right whitespace-nowrap">
-                                <span class="text-xs text-gray-400 line-through block">349.000đ</span>
-                                <span class="font-extrabold text-red-600 text-xl">199.000đ</span>
+                            <span class="font-bold text-spa">349.000đ</span>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-bold text-gray-800">Đau Thắt Lưng, Khớp Gối, Suy Giãn Tĩnh Mạch</p>
+                                <p class="text-xs text-spa font-medium">Đắp thuốc đông y</p>
                             </div>
+                            <span class="font-bold text-spa">349.000đ</span>
                         </div>
                     </div>
-                    <div class="flex justify-between items-start">
+                </div>
+
+                <!-- Cột Massage Body -->
+                <div class="bg-white p-6 rounded-2xl shadow-md">
+                    <h5 class="text-xl font-bold text-spa-dark mb-4 border-b pb-2">Massage Body (Đá Nóng)</h5>
+                    <div class="space-y-5">
+                        <div class="flex justify-between items-center">
+                            <p class="font-bold text-gray-800">Gói 60 Phút</p>
+                            <span class="font-bold text-spa">299.000đ</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <p class="font-bold text-gray-800">Gói 90 Phút</p>
+                            <span class="font-bold text-spa">400.000đ</span>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="font-bold text-gray-800">Gói 120 Phút</p>
+                                <p class="text-xs text-spa font-medium">Tặng gội đầu</p>
+                            </div>
+                            <span class="font-bold text-spa">500.000đ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Combo & Triệt Lông -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2"><span
+                            class="text-spa text-3xl">✨</span> Combo Massage</h4>
+                    <div class="bg-white p-6 rounded-2xl shadow-md space-y-4">
+                        <div class="flex justify-between items-center border-b border-gray-100 pb-2">
+                            <p class="font-bold text-gray-800">Massage Body (60') + Gội Đầu</p>
+                            <span class="font-bold text-spa">349.000đ</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-gray-100 pb-2">
+                            <p class="font-bold text-gray-800">Massage Body (90') + Gội Đầu</p>
+                            <span class="font-bold text-spa">449.000đ</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <p class="font-bold text-gray-800">Trị Liệu Vai, Cổ, Gáy + Gội Đầu</p>
+                            <span class="font-bold text-spa">399.000đ</span>
+                        </div>
+                    </div>
+
+                    <!-- Referral Banner (#43) -->
+                    <div class="mt-6 bg-amber-50 border border-amber-200 rounded-2xl p-5 shadow-sm">
+                        <p class="font-bold text-gray-900 text-base mb-1">🎁 Ưu Đãi Giới Thiệu Bạn Bè</p>
+                        <p class="text-sm text-gray-700">
+                            Giới thiệu người thân hoặc bạn bè đến Trúc Lam Spa — <strong>giảm ngay 50.000đ cho cả hai</strong> trong lần trải nghiệm tiếp theo!
+                        </p>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2"><span
+                            class="text-spa text-3xl">🌸</span> Bảng Giá Triệt Lông</h4>
+                    <div class="bg-white p-6 rounded-2xl shadow-md overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="text-gray-600 border-b-2 border-spa-light">
+                                    <th class="py-2 font-medium">Vùng Triệt</th>
+                                    <th class="py-2 font-medium text-center">1 Lần</th>
+                                    <th class="py-2 font-medium text-right">10 Lần</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-sm">
+                                <tr class="border-b border-gray-50">
+                                    <td class="py-2 font-medium text-gray-800">Rìa mép</td>
+                                    <td class="py-2 text-center text-gray-500">-</td>
+                                    <td class="py-2 text-right text-spa font-bold">500.000đ</td>
+                                </tr>
+                                <tr class="border-b border-gray-50">
+                                    <td class="py-2 font-medium text-gray-800">Râu quai nón</td>
+                                    <td class="py-2 text-center text-gray-500">-</td>
+                                    <td class="py-2 text-right text-spa font-bold">1.000.000đ</td>
+                                </tr>
+                                <tr class="border-b border-gray-50">
+                                    <td class="py-2 font-medium text-gray-800">Mặt</td>
+                                    <td class="py-2 text-center text-gray-500">-</td>
+                                    <td class="py-2 text-right text-spa font-bold">1.000.000đ</td>
+                                </tr>
+                                <tr class="border-b border-gray-50">
+                                    <td class="py-2 font-medium text-gray-800">Nách</td>
+                                    <td class="py-2 text-center">100.000đ</td>
+                                    <td class="py-2 text-right text-spa font-bold">500.000đ</td>
+                                </tr>
+                                <tr class="border-b border-gray-50">
+                                    <td class="py-2 font-medium text-gray-800">Full Tay</td>
+                                    <td class="py-2 text-center">150.000đ</td>
+                                    <td class="py-2 text-right text-spa font-bold">1.000.000đ</td>
+                                </tr>
+                                <tr class="border-b border-gray-50">
+                                    <td class="py-2 font-medium text-gray-800">Lông Chân</td>
+                                    <td class="py-2 text-center">200.000đ</td>
+                                    <td class="py-2 text-right text-spa font-bold">1.500.000đ</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 font-medium text-gray-800">Bikini</td>
+                                    <td class="py-2 text-center">200.000đ</td>
+                                    <td class="py-2 text-right text-spa font-bold">1.300.000đ</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Đặt Lịch Online (#dat-lich) -->
+        <section id="dat-lich" class="bg-white py-16 px-4 border-t border-teal-100">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-8">
+                    <h3 class="text-3xl font-bold text-spa-dark mb-3">Đặt Lịch Online Nhanh</h3>
+                    <p class="text-gray-600">Điền thông tin bên dưới để tạo sẵn phiếu hẹn, sao chép và gửi qua Messenger hoặc Zalo chỉ với 1 chạm.</p>
+                </div>
+
+                <form id="booking-form" class="bg-spa-light p-6 sm:p-8 rounded-2xl shadow-md border border-teal-100 space-y-5">
+                    <div class="grid sm:grid-cols-2 gap-4">
                         <div>
-                            <p class="font-bold text-gray-800">Trị Liệu Đau Thần Kinh Tọa</p>
-                            <p class="text-xs text-red-500 font-medium">Tặng đắp thuốc đông y</p>
+                            <label for="booking-name" class="block text-sm font-semibold text-gray-800 mb-1.5">Họ và tên</label>
+                            <input id="booking-name" type="text" required placeholder="VD: Anh Minh / Chị Lan"
+                                class="w-full px-4 py-2.5 rounded-xl border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-spa">
                         </div>
-                        <span class="font-bold text-spa">349.000đ</span>
-                    </div>
-                    <div class="flex justify-between items-start">
                         <div>
-                            <p class="font-bold text-gray-800">Đau Thắt Lưng, Khớp Gối, Suy Giãn Tĩnh Mạch</p>
-                            <p class="text-xs text-red-500 font-medium">Đắp thuốc đông y</p>
+                            <label for="booking-phone" class="block text-sm font-semibold text-gray-800 mb-1.5">Số điện thoại</label>
+                            <input id="booking-phone" type="tel" required placeholder="VD: 0937xxxxxx"
+                                class="w-full px-4 py-2.5 rounded-xl border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-spa">
                         </div>
-                        <span class="font-bold text-spa">349.000đ</span>
                     </div>
-                </div>
-            </div>
 
-            <!-- Cột Massage Body -->
-            <div class="bg-white p-6 rounded-2xl shadow-md">
-                <h5 class="text-xl font-bold text-spa-dark mb-4 border-b pb-2">Massage Body (Đá Nóng)</h5>
-                <div class="space-y-5">
-                    <div class="flex justify-between items-center">
-                        <p class="font-bold text-gray-800">Gói 60 Phút</p>
-                        <span class="font-bold text-spa">299.000đ</span>
-                    </div>
-                    <div class="flex justify-between items-center">
-                        <p class="font-bold text-gray-800">Gói 90 Phút</p>
-                        <span class="font-bold text-spa">400.000đ</span>
-                    </div>
-                    <div class="flex justify-between items-start">
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="sm:col-span-1">
+                            <label for="booking-service" class="block text-sm font-semibold text-gray-800 mb-1.5">Dịch vụ</label>
+                            <select id="booking-service"
+                                class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-spa">
+                                <option value="Trị liệu Cổ Vai Gáy 60' (349.000đ - Cam kết hiệu quả)">Trị liệu Cổ Vai Gáy 60' (349K)</option>
+                                <option value="Trị liệu Đau Thần Kinh Tọa / Thắt Lưng (349.000đ)">Trị liệu Thần Kinh Tọa / Thắt Lưng (349K)</option>
+                                <option value="Combo Trị Liệu Vai Cổ Gáy + Gội Đầu (399.000đ)">Combo Trị Liệu + Gội Đầu (399K)</option>
+                                <option value="Gội Đầu Dưỡng Sinh 60' (169.000đ)">Gội Đầu Dưỡng Sinh 60' (169K)</option>
+                                <option value="Massage Body Đá Nóng 60' (299.000đ)">Massage Body Đá Nóng 60' (299K)</option>
+                                <option value="Tư vấn dịch vụ khác">Tư vấn dịch vụ khác</option>
+                            </select>
+                        </div>
                         <div>
-                            <p class="font-bold text-gray-800">Gói 120 Phút</p>
-                            <p class="text-xs text-red-500 font-medium">Tặng gội đầu</p>
+                            <label for="booking-date" class="block text-sm font-semibold text-gray-800 mb-1.5">Ngày đến</label>
+                            <input id="booking-date" type="date" required
+                                class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-spa">
                         </div>
-                        <span class="font-bold text-spa">500.000đ</span>
+                        <div>
+                            <label for="booking-time" class="block text-sm font-semibold text-gray-800 mb-1.5">Khung giờ (10h–22h)</label>
+                            <select id="booking-time"
+                                class="w-full px-3.5 py-2.5 rounded-xl border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-spa">
+                                <option value="10:00 - 12:00">10:00 – 12:00</option>
+                                <option value="12:00 - 14:00">12:00 – 14:00</option>
+                                <option value="14:00 - 17:00">14:00 – 17:00</option>
+                                <option value="17:00 - 19:00" selected>17:00 – 19:00</option>
+                                <option value="19:00 - 21:00">19:00 – 21:00</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="booking-note" class="block text-sm font-semibold text-gray-800 mb-1.5">Tình trạng / Ghi chú (tuỳ chọn)</label>
+                        <input id="booking-note" type="text" placeholder="VD: Đau vai gáy bên phải khoảng 2 tuần, muốn đặt 1 giường..."
+                            class="w-full px-4 py-2.5 rounded-xl border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-spa">
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-spa-dark hover:bg-teal-900 text-white font-bold py-3.5 px-6 rounded-xl shadow-md transition text-base">
+                        ✅ Tạo Phiếu Đặt Lịch &amp; Sao Chép Nhanh
+                    </button>
+
+                    <!-- Result Box after submit -->
+                    <div id="booking-result" class="hidden bg-white border-2 border-spa rounded-xl p-5 space-y-4">
+                        <div class="flex items-center justify-between gap-2 flex-wrap">
+                            <span id="booking-copy-status" class="text-sm font-bold text-spa-dark">
+                                ✅ Đã tạo phiếu đặt lịch và sao chép vào bộ nhớ tạm!
+                            </span>
+                            <button type="button" id="booking-copy-btn"
+                                class="text-xs font-semibold bg-teal-50 text-spa-dark border border-teal-200 px-3 py-1 rounded-lg hover:bg-teal-100">
+                                📋 Sao chép lại
+                            </button>
+                        </div>
+                        <pre id="booking-preview" class="text-xs sm:text-sm bg-gray-50 p-3 rounded-lg border border-gray-200 whitespace-pre-wrap font-sans text-gray-800"></pre>
+                        <p class="text-xs text-gray-600">Bấm chọn kênh bên dưới và dán (Ctrl+V / Dán) để KTV giữ giường ngay cho bạn trong 5 phút:</p>
+                        <div class="grid sm:grid-cols-3 gap-3">
+                            <a href="https://m.me/61552107865259" target="_blank" rel="noopener noreferrer"
+                                class="bg-blue-600 hover:bg-blue-700 text-white text-center font-bold py-2.5 px-4 rounded-xl text-sm transition">
+                                💬 Gửi qua Messenger
+                            </a>
+                            <a href="https://zalo.me/0938967566" target="_blank" rel="noopener noreferrer"
+                                class="bg-[#0068FF] hover:bg-[#0054cc] text-white text-center font-bold py-2.5 px-4 rounded-xl text-sm transition">
+                                💙 Gửi qua Zalo
+                            </a>
+                            <a href="tel:0937967566"
+                                class="bg-spa hover:bg-spa-dark text-white text-center font-bold py-2.5 px-4 rounded-xl text-sm transition">
+                                📞 Gọi 093 796 75 66
+                            </a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- 6. Bản Đồ & Chỉ Đường (Google Maps Embed) -->
+        <section id="ban-do" class="py-14 px-4 bg-spa-light">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-8">
+                    <h3 class="text-3xl font-bold text-spa-dark mb-3">Địa Chỉ &amp; Đường Đi</h3>
+                    <p class="text-gray-600">38 Tạ Quang Bửu, Chánh Hưng (Phường 2 cũ), Quận 8, TP.HCM — Gần cầu Chữ Y, dễ tìm, có chỗ để xe.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden grid md:grid-cols-3">
+                    <div class="md:col-span-2 h-72 md:h-96">
+                        <iframe
+                            title="Bản đồ Trúc Lam Spa - 38 Tạ Quang Bửu, Quận 8"
+                            src="https://maps.google.com/maps?q=10.7442854,106.6849378+(Lam%20Spa%20-%2038%20T%E1%BA%A1%20Quang%20B%E1%BB%ADu)&hl=vi&z=16&output=embed"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="p-6 flex flex-col justify-center space-y-4">
+                        <div>
+                            <h4 class="font-bold text-lg text-spa-dark mb-1">Trúc Lam Spa (Lam Spa)</h4>
+                            <p class="text-sm text-gray-600">38 Tạ Quang Bửu, Chánh Hưng, Quận 8, TP.HCM</p>
+                        </div>
+                        <div class="text-sm text-gray-700 space-y-1.5">
+                            <p><strong>⏰ Giờ mở cửa:</strong> 10:00 – 22:00 (Cả tuần)</p>
+                            <p><strong>📞 Hotline:</strong> <a href="tel:0937967566" class="text-spa font-bold hover:underline">093 796 75 66</a></p>
+                            <p><strong>⭐ Đánh giá:</strong> 5.0/5 trên Google Maps</p>
+                        </div>
+                        <a href="https://maps.app.goo.gl/U1SUJUK53sbnyC6W9" target="_blank" rel="noopener noreferrer"
+                            class="inline-block bg-spa-dark hover:bg-teal-900 text-white text-center font-bold py-3 px-4 rounded-xl text-sm transition">
+                            📍 Mở Google Maps Chỉ Đường
+                        </a>
                     </div>
                 </div>
             </div>
-        </div>
-
-        <!-- 3. Combo & Triệt Lông -->
-        <div class="grid md:grid-cols-2 gap-8">
-            <div>
-                <h4 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2"><span
-                        class="text-spa text-3xl">✨</span> Combo Massage</h4>
-                <div class="bg-white p-6 rounded-2xl shadow-md space-y-4">
-                    <div class="flex justify-between items-center border-b border-gray-100 pb-2">
-                        <p class="font-bold text-gray-800">Massage Body (60') + Gội Đầu</p>
-                        <span class="font-bold text-spa">349.000đ</span>
-                    </div>
-                    <div class="flex justify-between items-center border-b border-gray-100 pb-2">
-                        <p class="font-bold text-gray-800">Massage Body (90') + Gội Đầu</p>
-                        <span class="font-bold text-spa">449.000đ</span>
-                    </div>
-                    <div class="flex justify-between items-center">
-                        <p class="font-bold text-gray-800">Trị Liệu Vai, Cổ, Gáy + Gội Đầu</p>
-                        <span class="font-bold text-spa">399.000đ</span>
-                    </div>
-                </div>
-            </div>
-
-            <div>
-                <h4 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-2"><span
-                        class="text-spa text-3xl">🌸</span> Bảng Giá Triệt Lông</h4>
-                <div class="bg-white p-6 rounded-2xl shadow-md overflow-x-auto">
-                    <table class="w-full text-left border-collapse">
-                        <thead>
-                            <tr class="text-gray-500 border-b-2 border-spa-light">
-                                <th class="py-2 font-medium">Vùng Triệt</th>
-                                <th class="py-2 font-medium text-center">1 Lần</th>
-                                <th class="py-2 font-medium text-right">10 Lần</th>
-                            </tr>
-                        </thead>
-                        <tbody class="text-sm">
-                            <tr class="border-b border-gray-50">
-                                <td class="py-2 font-medium text-gray-800">Rìa mép</td>
-                                <td class="py-2 text-center text-gray-500">-</td>
-                                <td class="py-2 text-right text-spa font-bold">500.000đ</td>
-                            </tr>
-                            <tr class="border-b border-gray-50">
-                                <td class="py-2 font-medium text-gray-800">Râu quai nón</td>
-                                <td class="py-2 text-center text-gray-500">-</td>
-                                <td class="py-2 text-right text-spa font-bold">1.000.000đ</td>
-                            </tr>
-                            <tr class="border-b border-gray-50">
-                                <td class="py-2 font-medium text-gray-800">Mặt</td>
-                                <td class="py-2 text-center text-gray-500">-</td>
-                                <td class="py-2 text-right text-spa font-bold">1.000.000đ</td>
-                            </tr>
-                            <tr class="border-b border-gray-50">
-                                <td class="py-2 font-medium text-gray-800">Nách</td>
-                                <td class="py-2 text-center">100.000đ</td>
-                                <td class="py-2 text-right text-spa font-bold">500.000đ</td>
-                            </tr>
-                            <tr class="border-b border-gray-50">
-                                <td class="py-2 font-medium text-gray-800">Full Tay</td>
-                                <td class="py-2 text-center">150.000đ</td>
-                                <td class="py-2 text-right text-spa font-bold">1.000.000đ</td>
-                            </tr>
-                            <tr class="border-b border-gray-50">
-                                <td class="py-2 font-medium text-gray-800">Lông Chân</td>
-                                <td class="py-2 text-center">200.000đ</td>
-                                <td class="py-2 text-right text-spa font-bold">1.500.000đ</td>
-                            </tr>
-                            <tr>
-                                <td class="py-2 font-medium text-gray-800">Bikini</td>
-                                <td class="py-2 text-center">200.000đ</td>
-                                <td class="py-2 text-right text-spa font-bold">1.300.000đ</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Khu vực chèn Ảnh/Video -->
-    <section class="bg-white py-16 px-4">
-        <div class="max-w-5xl mx-auto text-center">
-            <h3 class="text-3xl font-bold text-spa-dark mb-4">Không Gian & Trải Nghiệm</h3>
-            <p class="text-gray-600 mb-8">Nơi gác lại những ồn ào của nhịp sống đô thị.</p>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <img src="./assets/goi-dau-duong-sinh-3.png" alt="Gội đầu dưỡng sinh"
-                    class="w-full h-48 object-cover rounded-lg shadow-sm">
-                <img src="./assets/tri-lieu-co-vai-gay-3.png" alt="Massage trị liệu"
-                    class="w-full h-48 object-cover rounded-lg shadow-sm">
-                <img src="./assets/anh-khong-gian.jpg" alt="Gội đầu dưỡng sinh"
-                    class="w-full h-48 object-cover rounded-lg shadow-sm">
-                <img src="./assets/anh-khong-gian-3.jpg" alt="Gội đầu dưỡng sinh"
-                    class="w-full h-48 object-cover rounded-lg shadow-sm">
-            </div>
-        </div>
-    </section>
+        </section>
     </main>
 
     <!-- Footer & Thông tin liên hệ -->
@@ -390,29 +646,31 @@
         <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8">
             <div>
                 <div class="flex items-center gap-3 mb-4">
-                    <img src="./assets/lam-spa-icon.jpg" alt="Trúc Lam Spa Logo"
-                        class="h-10 opacity-90 rounded-full bg-white p-1">
+                    <img src="./assets/lam-spa-icon.jpeg" alt="Trúc Lam Spa Logo"
+                        class="h-10 w-10 object-cover opacity-95 rounded-full bg-white p-0.5">
                     <h4 class="text-2xl font-bold text-white">Trúc Lam Spa</h4>
                 </div>
                 <p class="mb-2"><strong>📍 Địa chỉ:</strong> 38 Tạ Quang Bửu, Chánh Hưng (Phường 2 cũ), Quận 8, TP HCM.</p>
                 <p class="mb-2"><strong>⏰ Giờ mở cửa:</strong> 10:00 – 22:00 (Tất cả các ngày trong tuần)</p>
                 <p class="mb-3"><strong>📞 Hotline:</strong> <a href="tel:0937967566"
-                        class="text-spa-light hover:text-white transition font-semibold">093 796 75 66</a></p>
-                <div class="flex items-center gap-3 text-sm text-gray-400 mt-2">
-                    <a href="https://zalo.me/0938967566" target="_blank" class="hover:text-white underline">💬 Zalo tư vấn</a>
+                        class="text-teal-300 hover:text-white transition font-semibold">093 796 75 66</a></p>
+                <div class="flex items-center gap-3 text-sm text-gray-400 mt-2 flex-wrap">
+                    <a href="https://zalo.me/0938967566" target="_blank" rel="noopener noreferrer" class="hover:text-white underline">💬 Zalo tư vấn</a>
                     <span>•</span>
-                    <a href="https://www.tiktok.com/@truclamchuyencovaigay" target="_blank" class="hover:text-white underline">🎵 TikTok</a>
+                    <a href="https://www.tiktok.com/@truclamchuyencovaigay" target="_blank" rel="noopener noreferrer" class="hover:text-white underline">🎵 TikTok</a>
+                    <span>•</span>
+                    <a href="https://maps.app.goo.gl/U1SUJUK53sbnyC6W9" target="_blank" rel="noopener noreferrer" class="hover:text-white underline">📍 Google Maps</a>
                 </div>
-                <p class="text-xs text-gray-500 mt-6">© 2026 Trúc Lam Spa. Đến là khoẻ - Đến là đẹp.</p>
+                <p class="text-xs text-gray-400 mt-6">© 2026 Trúc Lam Spa. Đến là khoẻ - Đến là đẹp.</p>
             </div>
             <div class="flex flex-col justify-center gap-3">
-                <p class="mb-1 text-lg">Liên hệ đặt lịch trực tiếp qua Fanpage hoặc Zalo để giữ suất Giờ Vàng 199K!</p>
+                <p class="mb-1 text-lg text-white">Đặt lịch trị liệu Cổ Vai Gáy 349K (Không hết đau = Miễn phí) ngay hôm nay!</p>
                 <div class="flex flex-col sm:flex-row gap-3">
-                    <a href="https://m.me/61552107865259" target="_blank"
+                    <a href="https://m.me/61552107865259" target="_blank" rel="noopener noreferrer"
                         class="inline-block bg-blue-600 text-white text-center px-6 py-3 rounded-lg font-bold hover:bg-blue-700 transition shadow-lg flex-1">
                         💬 Inbox Fanpage Ngay
                     </a>
-                    <a href="https://zalo.me/0938967566" target="_blank"
+                    <a href="https://zalo.me/0938967566" target="_blank" rel="noopener noreferrer"
                         class="inline-block bg-teal-600 text-white text-center px-6 py-3 rounded-lg font-bold hover:bg-teal-700 transition shadow-lg flex-1">
                         🌿 Nhắn Tin Zalo
                     </a>
@@ -424,15 +682,15 @@
     <!-- Floating Action Buttons -->
     <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
         <!-- Zalo Button -->
-        <a href="https://zalo.me/0938967566" target="_blank" title="Chat Zalo"
+        <a href="https://zalo.me/0938967566" target="_blank" rel="noopener noreferrer" title="Chat Zalo" aria-label="Chat Zalo Trúc Lam Spa"
             class="bg-[#0068FF] text-white p-3.5 rounded-full shadow-2xl hover:bg-[#0054cc] hover:scale-110 transition-transform flex items-center justify-center">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M12.49 10.2722v-.4496h1.3467v6.3218h-.7704a.576.576 0 01-.5763-.5729l-.0006.0005a3.273 3.273 0 01-1.9372.6321c-1.8138 0-3.2844-1.4697-3.2844-3.2823 0-1.8125 1.4706-3.2822 3.2844-3.2822a3.273 3.273 0 011.9372.6321l.0006.0005zM6.9188 7.7896v.205c0 .3823-.051.6944-.2995 1.0605l-.03.0343c-.0542.0615-.1815.206-.2421.2843L2.024 14.8h4.8948v.7682a.5764.5764 0 01-.5767.5761H0v-.3622c0-.4436.1102-.6414.2495-.8476L4.8582 9.23H.1922V7.7896h6.7266zm8.5513 8.3548a.4805.4805 0 01-.4803-.4798v-7.875h1.4416v8.3548H15.47zM20.6934 9.6C22.52 9.6 24 11.0807 24 12.9044c0 1.8252-1.4801 3.306-3.3066 3.306-1.8264 0-3.3066-1.4808-3.3066-3.306 0-1.8237 1.4802-3.3044 3.3066-3.3044zm-10.1412 5.253c1.0675 0 1.9324-.8645 1.9324-1.9312 0-1.065-.865-1.9295-1.9324-1.9295s-1.9324.8644-1.9324 1.9295c0 1.0667.865 1.9312 1.9324 1.9312zm10.1412-.0033c1.0737 0 1.945-.8707 1.945-1.9453 0-1.073-.8713-1.9436-1.945-1.9436-1.0753 0-1.945.8706-1.945 1.9436 0 1.0746.8697 1.9453 1.945 1.9453z"/>
             </svg>
         </a>
         <!-- Messenger Button -->
-        <a href="https://m.me/61552107865259" target="_blank" title="Chat Messenger"
-            class="bg-blue-500 text-white p-3.5 rounded-full shadow-2xl hover:bg-blue-600 hover:scale-110 transition-transform flex items-center justify-center">
+        <a href="https://m.me/61552107865259" target="_blank" rel="noopener noreferrer" title="Chat Messenger" aria-label="Chat Messenger Trúc Lam Spa"
+            class="bg-blue-600 text-white p-3.5 rounded-full shadow-2xl hover:bg-blue-700 hover:scale-110 transition-transform flex items-center justify-center">
             <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24">
                 <path
                     d="M12 2C6.477 2 2 6.145 2 11.259c0 2.915 1.528 5.485 3.921 7.151v4.331l3.585-1.956c.795.222 1.631.341 2.494.341 5.523 0 10-4.145 10-9.259C22 6.145 17.523 2 12 2zm1.085 12.353l-2.613-2.793-5.097 2.793 5.617-5.967 2.65 2.792 5.061-2.792-5.618 5.967z" />
@@ -440,8 +698,85 @@
         </a>
     </div>
 
-    <!-- GA4 Event Tracking (A1) -->
+    <!-- Booking Logic + GA4 & Meta Pixel Event Tracking -->
     <script>
+    function trackConversion(category, label, text, metaEvent) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'cta_click', {
+          event_category: category,
+          event_label: label,
+          link_text: text || ''
+        });
+      }
+      if (typeof fbq === 'function' && metaEvent) {
+        fbq('track', metaEvent, { content_name: label });
+      }
+    }
+
+    // === Online Booking Form ===
+    (function() {
+      var dateInput = document.getElementById('booking-date');
+      if (dateInput) {
+        var today = new Date();
+        var yyyy = today.getFullYear();
+        var mm = String(today.getMonth() + 1).padStart(2, '0');
+        var dd = String(today.getDate()).padStart(2, '0');
+        dateInput.value = yyyy + '-' + mm + '-' + dd;
+        dateInput.min = dateInput.value;
+      }
+
+      var form = document.getElementById('booking-form');
+      var resultBox = document.getElementById('booking-result');
+      var preview = document.getElementById('booking-preview');
+      var copyStatus = document.getElementById('booking-copy-status');
+      var copyBtn = document.getElementById('booking-copy-btn');
+      var lastSummary = '';
+
+      function copyBookingText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function() {
+            copyStatus.textContent = '✅ Đã tạo phiếu đặt lịch và sao chép vào bộ nhớ tạm!';
+          }).catch(function() {
+            copyStatus.textContent = '✅ Đã tạo phiếu đặt lịch! Bấm "Sao chép lại" nếu cần.';
+          });
+        } else {
+          copyStatus.textContent = '✅ Đã tạo phiếu đặt lịch! Hãy chọn kênh gửi bên dưới.';
+        }
+      }
+
+      if (form) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          var name = document.getElementById('booking-name').value.trim();
+          var phone = document.getElementById('booking-phone').value.trim();
+          var service = document.getElementById('booking-service').value;
+          var date = document.getElementById('booking-date').value;
+          var time = document.getElementById('booking-time').value;
+          var note = document.getElementById('booking-note').value.trim();
+
+          lastSummary = [
+            '🌿 ĐẶT LỊCH TRÚC LAM SPA (38 Tạ Quang Bửu, Q8)',
+            '• Khách hàng: ' + name,
+            '• SĐT: ' + phone,
+            '• Dịch vụ: ' + service,
+            '• Thời gian: ' + date + ' (' + time + ')'
+          ].concat(note ? ['• Ghi chú: ' + note] : []).join('\n');
+
+          preview.textContent = lastSummary;
+          resultBox.classList.remove('hidden');
+          copyBookingText(lastSummary);
+          trackConversion('conversion', 'online_booking_form', service, 'Lead');
+          resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function() {
+          if (lastSummary) copyBookingText(lastSummary);
+        });
+      }
+    })();
+
     // === CTA Click Tracking ===
     document.addEventListener('click', function(e) {
       var link = e.target.closest('a[href]');
@@ -450,28 +785,15 @@
       var text = link.textContent.trim().substring(0, 50);
 
       if (href.indexOf('m.me/') !== -1) {
-        gtag('event', 'cta_click', {
-          event_category: 'conversion',
-          event_label: 'messenger',
-          link_text: text
-        });
+        trackConversion('conversion', 'messenger', text, 'Contact');
       } else if (href.indexOf('zalo.me/') !== -1) {
-        gtag('event', 'cta_click', {
-          event_category: 'conversion',
-          event_label: 'zalo',
-          link_text: text
-        });
+        trackConversion('conversion', 'zalo', text, 'Contact');
       } else if (href.indexOf('tel:') === 0) {
-        gtag('event', 'cta_click', {
-          event_category: 'conversion',
-          event_label: 'phone_call',
-          link_text: text
-        });
+        trackConversion('conversion', 'phone_call', text, 'Contact');
       } else if (href.indexOf('tiktok.com') !== -1) {
-        gtag('event', 'cta_click', {
-          event_category: 'social',
-          event_label: 'tiktok'
-        });
+        trackConversion('social', 'tiktok', text, null);
+      } else if (href.indexOf('maps.app.goo.gl') !== -1) {
+        trackConversion('conversion', 'google_maps', text, null);
       }
     });
 
@@ -484,7 +806,9 @@
       [25, 50, 75].forEach(function(m) {
         if (percent >= m && !scrollMilestones[m]) {
           scrollMilestones[m] = true;
-          gtag('event', 'scroll_depth', { percent_scrolled: m });
+          if (typeof gtag === 'function') {
+            gtag('event', 'scroll_depth', { percent_scrolled: m });
+          }
         }
       });
     });
@@ -493,7 +817,9 @@
     var timeMarkers = [30, 60, 120];
     timeMarkers.forEach(function(sec) {
       setTimeout(function() {
-        gtag('event', 'time_on_page', { seconds: sec });
+        if (typeof gtag === 'function') {
+          gtag('event', 'time_on_page', { seconds: sec });
+        }
       }, sec * 1000);
     });
     </script>
